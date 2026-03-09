@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <style>
+        :root {
+            --bg-dark: #121826;
+            --accent-blue: #3b82f6;
+            --accent-hover: #2563eb;
+            --text-main: #ffffff;
+            --text-dim: #94a3b8;
+            --success-green: #10b981;
+        }
+
+        body {
+            width: 320px;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            border: 1px solid #2d3748;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .header {
+            border-bottom: 1px solid #2d3748;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 22px;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+        }
+
+        .sub-header {
+            font-size: 10px;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .protocol-box {
+            background: rgba(59, 130, 246, 0.05);
+            border-left: 3px solid var(--accent-blue);
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 11px;
+            color: var(--text-dim);
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 10px;
+            font-weight: 700;
+            color: var(--accent-blue);
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: var(--accent-blue);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .success-msg {
+            color: var(--success-green);
+            font-size: 11px;
+            margin-top: 6px;
+            text-align: center;
+            font-weight: bold;
+            display: none;
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 9px;
+            color: var(--text-dim);
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>ZORG-Ω</h2>
+            <div class="sub-header">Data Grabber v1.2</div>
+        </div>
+        <div class="protocol-box">PROTOCOL: Extracting event identifiers...</div>
+
+        <div class="input-group">
+            <label>Step 1: Protocol Payload</label>
+            <button id="copy-payload">Copy Payload</button>
+            <div id="payload-success" class="success-msg">✓ PAYLOAD COPIED</div>
+        </div>
+
+        <div class="input-group">
+            <label>Step 2: Session Cookie</label>
+            <button id="copy-cookies">Copy Cookies</button>
+            <div id="cookie-success" class="success-msg">✓ COOKIES COPIED</div>
+        </div>
+        <div class="footer">Powered by YahiaH</div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
